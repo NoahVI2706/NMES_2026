@@ -1,0 +1,32 @@
+# Regenerable Gmsh/GetDP data (often hundreds of MB)
+*.msh
+*.pre
+*.res
+*.pos
+
+# Generated logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local IDE/editor and OS state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local user-specific PowerShell environment configuration
+setup.ps1
+
+# Optional repository-wide generated outputs (retain selected CSV, DAT, TXT, PNG)
+# NOTE: No blanket res/ or outputs/ exclusion: those folders contain compact
+# numerical tables and reproducibility data that SHOULD be tracked.
