@@ -1,5 +1,5 @@
 DefineConstant[
-  bottom_bc = {1, Choices {0="Dirichlet T=T_amb",1="Zero flux"}, Name "Boundary/Bottom condition"},
+  bottom_bc = {0, Choices {0="Dirichlet T=T_amb",1="Zero flux"}, Name "Boundary/Bottom condition"},
   kappa_uniform = {0, Choices {0="Real kappa",1="Uniform kappa=1"}, Name "Test/Uniform kappa"},
   surface_bc = {0, Choices {0="Convection",1="Dirichlet T=T_amb"}, Name "Boundary/Ground-air surface condition"},
   Freq = {50.0, Name "MQS/Frequency [Hz]"},

@@ -24,11 +24,10 @@ $gmsh  = $env:GMSH_EXE
 $getdp = $env:GETDP_EXE
 ```
 
-
 ```powershell
 New-Item -ItemType Directory -Force .\res | Out-Null
 & $gmsh .\cable_thermal.geo -2 -format msh2 -o .\cable_thermal.msh -v 1
-& $getdp .\cable_thermal.pro -setnumber sigma_conductor 2.4425e7 -setnumber kappa_xlpe 0.2857 -setnumber kappa_filler 0.1667 -setnumber kappa_polyethylene 0.2857 -setnumber sigma_Soil_mqs 0.01 -setnumber bottom_bc 1 -solve Coupled -pos ThermalOutputs -v 5
+& $getdp .\cable_thermal.pro -setnumber sigma_conductor 2.4425e7 -setnumber kappa_xlpe 0.2857 -setnumber kappa_filler 0.1667 -setnumber kappa_polyethylene 0.2857 -setnumber sigma_Soil_mqs 0.01 -setnumber bottom_bc 0 -solve Coupled -pos ThermalOutputs -v 5
 ```
 
 The effective conductor conductivity is prescribed as `2.4425e7 S/m` and the thermal conductivities are set to the values shown above. The remaining defaults are in the `.pro` files. The reported reference output is approximately **74.924510 W/m** total losses and **87.666084 °C** maximum conductor temperature; compare the generated values with `results.txt`.
