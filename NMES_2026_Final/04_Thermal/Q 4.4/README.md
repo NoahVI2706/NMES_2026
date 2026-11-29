@@ -31,6 +31,8 @@ New-Item -ItemType Directory -Force .\res | Out-Null
 py .\plot_T.py
 ```
 
+Use `python` if `py` does not work.
+
 Reference settings: `D=30 m`, `W=60 m`, `L=1 m`, `lc_cable=0.4 mm`, `Freq=50 Hz`, phase current `385 A RMS`, solid bonding, and zero-flux bottom (`bottom_bc=0`). The solver exports regional losses, temperature tables and `res/T_cable.pos` / `res/T_domain.pos`.
 
 ## Reference numerical values

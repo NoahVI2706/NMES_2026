@@ -28,6 +28,8 @@ py .\run_comparison.py
 py .\plot_results.py
 ```
 
+Use `python` if `py` does not work.
+
 The Python driver uses the two environment variables, generates the mesh and invokes GetDP for both cases. It uses `D=30 m`, `W=60 m`, `L=1 m`, `lc_cable=0.4 mm`, `Freq=50 Hz`, `I_rms=385 A`, and `sigma_Soil_mqs=0.5 S/m`. Both cases set `bottom_bc=1` (zero flux). `surface_bc=0` denotes convection; `surface_bc=1` fixes the surface temperature to ambient.
 
 ## Reference comparison

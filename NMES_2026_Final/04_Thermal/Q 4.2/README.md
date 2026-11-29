@@ -32,4 +32,6 @@ New-Item -ItemType Directory -Force .\res | Out-Null
 py .\plot_T.py
 ```
 
-The mesh, solution and post-processing should produce `res/T_domain.pos`,`res/T_cable.pos`res/T_domain.pos, plus `T_domain.png` and `T_cable.png`. To impose a zero-heat-flux condition at the bottom boundary, change `-setnumber bottom 0` to `-setnumber bottom 1`. Review `cable_thermal.pro` and `thermal_formulation.pro` for remaining boundary and material settings.
+Use `python` if `py` does not work.Use `python`if `py`does not work.
+
+The mesh, solution and post-processing should produce `res/T_domain.pos`,`res/T_cable.pos`, plus `T_domain.png` and `T_cable.png`. To impose a zero-heat-flux condition at the bottom boundary, change `-setnumber bottom 0` to `-setnumber bottom 1`. Review `cable_thermal.pro` and `thermal_formulation.pro` for remaining boundary and material settings.

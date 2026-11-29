@@ -59,4 +59,4 @@ python .\\run_nonlinear.py --gmsh "$gmsh" --getdp "$getdp" --meshes 1.0
 python .\\run_nonlinear.py --gmsh "$gmsh" --getdp "$getdp" --meshes 1.0 0.5
 ```
 
-If `python` is not recognised, use `py -3`. For optional plots, run `python -m pip install matplotlib`. The driver generates its own Gmsh mesh and calls the coupled GetDP solve at every iteration; **do not manually rerun GetDP between iterations**.
+If `python` is not recognised, use `py -3` or `py`. For optional plots, run `python -m pip install matplotlib`. The driver generates its own Gmsh mesh and calls the coupled GetDP solve at every iteration; **do not manually rerun GetDP between iterations**.

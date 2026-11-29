@@ -23,17 +23,19 @@ $gmsh  = $env:GMSH_EXE
 $getdp = $env:GETDP_EXE
 ```
 
-
 ```powershell
 python .\run_study.py
 python .\plot_results.py
 ```
 
+Use `python` if `py` does not work.
+
 The Python driver reads `GMSH_EXE` and `GETDP_EXE` (or finds the tools on `PATH`) and runs the Gmsh/GetDP commands automatically; there is no need to run the solvers separately.
 
-| Study | Cases |
-|---|---|
-| A — cable mesh | `D=30 m`, `W=60 m`, `bottom_bc=0`; `lc_cable=2, 1, 0.5, 0.25 mm` |
+
+| Study              | Cases                                                                            |
+| -------------------- | ---------------------------------------------------------------------------------- |
+| A — cable mesh    | `D=30 m`, `W=60 m`, `bottom_bc=0`; `lc_cable=2, 1, 0.5, 0.25 mm`                 |
 | B — seabed domain | `lc_cable=0.5 mm`; `D=10, 20, 30, 60, 100 m`; `W=2D`; both `bottom_bc=0` and `1` |
 
 `bottom_bc=0` imposes ambient temperature; `bottom_bc=1` imposes zero heat flux. The near and far mesh sizes are specified in the geometry and driver. The reference plot reports a mean extrapolated conductor-temperature limit of approximately **59.2428 °C**. Check `results.csv` for errors before plotting, since solver errors are recorded as text in the CSV.
